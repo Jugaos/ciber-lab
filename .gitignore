@@ -1,0 +1,30 @@
+# Secretos: nunca al repositorio
+.env
+*.key
+*.pem
+secrets.*
+credenciales.*
+config_local.*
+
+# Datos crudos y de clientes
+datos/raw/
+datos/clientes/
+*.sqlite
+*.db
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# Máquinas virtuales y capturas pesadas
+*.vdi
+*.vmdk
+*.ova
+*.pcap
+*.pcapng
