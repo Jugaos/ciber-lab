@@ -1,0 +1,10 @@
+#!/bin/sh
+# Corre el control de secretos antes de cada commit.
+# Se activa una vez por copia del repositorio:  git config core.hooksPath .githooks
+for PY in python py python3; do
+    if command -v "$PY" >/dev/null 2>&1; then
+        exec "$PY" .githooks/revisar_secretos.py
+    fi
+done
+echo "Control de secretos: no encuentro Python. El commit se detiene."
+exit 1
