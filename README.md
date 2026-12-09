@@ -1,16 +1,19 @@
 # ciber-lab
 
-Hands-on security practice notes, hardened configurations and a fictional agribusiness case study (asset inventory, access control, backups, risk). Work in progress, in Spanish, with English summaries.
+Hands-on security practice notes, hardened configurations and fictional case studies for small businesses: a distributor (2027, first half) and a fruit packing house (from June 2027). Data, scripts, controls and reports for each case. Work in progress, in Spanish, with English summaries.
 
-Notas de práctica de ciberseguridad, configuraciones seguras y el caso de una agroempresa de práctica.
+Notas de práctica de seguridad de la información, configuraciones seguras y casos de práctica de pymes **ficticias**, con sus datos, scripts, controles e informes.
 
 ## Qué hay aquí
 - `laboratorio/`: prácticas hechas en mis propios equipos, máquinas virtuales y red de casa.
-- `agroempresa/`: caso de estudio de una empresa **ficticia**: inventario, accesos, copias, riesgos y políticas.
+- `distribuidora/`: caso de 2027, bloques 1 y 2. Una distribuidora **ficticia** pierde su archivo de pedidos.
 - `listas/`: listas de chequeo reutilizables.
+- `agroempresa/`: caso del plan anterior. Se conserva, sin trabajo nuevo.
+
+Desde el 21 de junio de 2027 se suma `empacadora/`: trazabilidad y gobierno de datos de una empacadora de fruta **ficticia**.
 
 ## Reglas
-- Todo lo de `agroempresa/` es inventado. No describe a ninguna empresa real.
+- Todo lo de `distribuidora/`, `empacadora/` y `agroempresa/` es inventado. No describe a ninguna empresa real.
 - Sin claves, contraseñas, direcciones reales ni datos de terceros.
 - Ninguna prueba sobre sistemas ajenos sin autorización escrita de su dueño.
 ## Control de secretos
